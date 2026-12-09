@@ -1,1 +1,9 @@
-Testing Github
+👋 Hi, I'm Mehrose Hashmi, an Automation Engineer based in Pune, India.
+
+🤖 I build RPA solutions with UiPath and Automation Anywhere.
+📊 I build data apps and data-driven workflows.
+⚙️ I create and maintain build/release workflows with GitHub Actions.
+🧠 I'm exploring Agentic AI, LLMs, RAG, and LangChain.
+💞️ I'm open to collaborating on Agentic AI and Forward Deployed Engineering projects.
+
+📫 Let's connect and build smarter automation together!
